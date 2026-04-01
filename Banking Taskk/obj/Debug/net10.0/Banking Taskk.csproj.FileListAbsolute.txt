@@ -1,0 +1,14 @@
+C:\Users\Lale\source\repos\Banking Taskk\bin\Debug\net10.0\Banking Taskk.exe
+C:\Users\Lale\source\repos\Banking Taskk\bin\Debug\net10.0\Banking Taskk.deps.json
+C:\Users\Lale\source\repos\Banking Taskk\bin\Debug\net10.0\Banking Taskk.runtimeconfig.json
+C:\Users\Lale\source\repos\Banking Taskk\bin\Debug\net10.0\Banking Taskk.dll
+C:\Users\Lale\source\repos\Banking Taskk\bin\Debug\net10.0\Banking Taskk.pdb
+C:\Users\Lale\source\repos\Banking Taskk\obj\Debug\net10.0\Banking Taskk.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lale\source\repos\Banking Taskk\obj\Debug\net10.0\Banking Taskk.AssemblyInfoInputs.cache
+C:\Users\Lale\source\repos\Banking Taskk\obj\Debug\net10.0\Banking Taskk.AssemblyInfo.cs
+C:\Users\Lale\source\repos\Banking Taskk\obj\Debug\net10.0\Banking Taskk.csproj.CoreCompileInputs.cache
+C:\Users\Lale\source\repos\Banking Taskk\obj\Debug\net10.0\Banking Taskk.dll
+C:\Users\Lale\source\repos\Banking Taskk\obj\Debug\net10.0\refint\Banking Taskk.dll
+C:\Users\Lale\source\repos\Banking Taskk\obj\Debug\net10.0\Banking Taskk.pdb
+C:\Users\Lale\source\repos\Banking Taskk\obj\Debug\net10.0\Banking Taskk.genruntimeconfig.cache
+C:\Users\Lale\source\repos\Banking Taskk\obj\Debug\net10.0\ref\Banking Taskk.dll
